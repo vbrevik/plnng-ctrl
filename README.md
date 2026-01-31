@@ -1,25 +1,35 @@
-# MSHNCTRL Planning
+# PLNNG-CTRL (Planning Module)
 
-Strategy and planning module for military operations.
+Operational planning and assumptions management for planners.
 
 ## Crates
 
 | Crate | Description |
 |-------|-------------|
-| `strategy` | Campaign strategy management |
-| `assumptions` | Planning assumptions tracking |
+| `assumptions` | Planning assumptions tracking and validation |
 | `planning-server` | Unified server for planning features |
 
-## Status
+## Target Users
 
-⚠️ **Development**: Backend scaffolding exists. Frontend components use mock data.
+- **Operational Planners**
+- **Joint Planning Groups (JPG)**
+- **Mission Planners**
 
-## Planned Features
+## Features
 
-- CONOPS (Concept of Operations)
-- COA (Course of Action) analysis
-- Campaign planning
-- Assumptions management
+- Planning assumptions CRUD
+- Assumption validation/invalidation
+- CONOPS development
+- COA analysis
+- Branch and sequel planning
+
+## Future Expansion
+
+This module will expand to include:
+- Detailed COA development
+- Wargaming integration
+- Synchronization matrix
+- Decision support matrix
 
 ## Quick Start
 
